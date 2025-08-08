@@ -1,0 +1,30 @@
+{
+  "name": "chatly-omegle-clone",
+  "version": "1.0.0",
+  "description": "A full-stack Omegle clone with video and text chat",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js",
+    "install-deps": "npm install && cd client && npm install"
+  },
+  "keywords": [
+    "omegle",
+    "chat",
+    "webrtc",
+    "video-chat",
+    "socket.io"
+  ],
+  "author": "Chatly Team",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "nodemon": "^3.0.1"
+  }
+}
